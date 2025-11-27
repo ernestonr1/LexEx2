@@ -3,6 +3,8 @@ LINQ: Language Integrated Query
 Query: fråga
 Integrated: integrerad
 Language: språk
+
+Den här filen har ändrats för att demonstrera hur git fungerar.
 */
 
 using System.Linq;
